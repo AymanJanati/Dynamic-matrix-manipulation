@@ -3,7 +3,7 @@
 // Ayman Janati - BDCC Group A
 
 // I-Creation d'une matrice
-double **creatematrice(int ligne)
+double **createMatrice(int ligne)
 {
     int i;
     double **matrice = malloc(ligne * sizeof(double *));
@@ -28,7 +28,19 @@ double **creatematrice(int ligne)
 // Par valeurs aleatoires
 
 // Saisie sure clavier
-
+int initialisationClavier(double **matrice, int ligne)
+{
+    int i, j;
+    for (i = 0; i < ligne; i++)
+    {
+        for (j = 0; j < ligne; j++)
+        {
+            printf("entrer valeur de indices %d %d", i, j);
+            scanf("%", &matrice[i][j]);
+        }
+    }
+    return 0;
+}
 // Depuis un fichier
 
 // III-Calcul matrecial
